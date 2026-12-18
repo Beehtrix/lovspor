@@ -26,7 +26,7 @@ from lovspor.legaltime.sunset import lapses
 from lovspor.legaltime.units import UNPLACED, inserted_chapter
 from lovspor.legaltime.verify import verify
 
-REPLAY_VERSION = "legaltime-replay-50"  # #1116 a temporary law's sunset (49: #1106)
+REPLAY_VERSION = "legaltime-replay-53"  # a numbered item repealing one act whole (50: #1116)
 
 
 def _stamp(value: datetime | None) -> str | None:
